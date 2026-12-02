@@ -340,6 +340,9 @@ plt.grid(True)
 plt.show()
 
 env.close()
+
+
+
 ```
 
 ---
@@ -361,11 +364,11 @@ env.close()
 
 ## Output
 
-<img width="522" height="55" alt="image" src="https://github.com/user-attachments/assets/04b82869-7361-4e2d-9c9d-5fb194d6530b" />
+<img width="442" height="267" alt="image" src="https://github.com/user-attachments/assets/061a60b0-4203-4f10-a0e7-f0ace8ce9737" />
 
-<img width="427" height="730" alt="image" src="https://github.com/user-attachments/assets/4feea246-acf9-479f-afee-50eb814ead18" />
+<img width="536" height="662" alt="image" src="https://github.com/user-attachments/assets/45a0adde-5791-4828-92e3-45ee165b566d" />
 
-<img width="957" height="595" alt="image" src="https://github.com/user-attachments/assets/6786a688-2df2-4c16-96df-20454b804caa" />
+<img width="932" height="607" alt="image" src="https://github.com/user-attachments/assets/75bfeb2c-6a88-4d63-a7e1-f4296f1027a0" />
 
 
 ## Result
